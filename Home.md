@@ -1,0 +1,1 @@
+The Community Mediator for Earth Prediction Systems (CMEPS) is a NUOPC-compliant Mediator component used for coupling Earth system model components.  It is currently being used in NCAR's Community Earth System Model and NOAA's subseasonal-to-seasonal coupled system.
